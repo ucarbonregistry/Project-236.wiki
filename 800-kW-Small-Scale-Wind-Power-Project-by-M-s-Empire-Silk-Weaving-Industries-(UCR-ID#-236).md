@@ -4,7 +4,8 @@ ________________________
 
 The proposed project titled under UCR is “800 kW small scale wind power project by M/s Empire Silk Weaving Industries”, which is a Wind Power project located in Jamnagar district in the state of Gujarat (India). As per the ex-ante estimate, the project will generate approximately 1,401 MWh of electricity per annum. The estimated annual average and the total CO2e emission reduction by the project activity is expected to be 1,261 tCO2e.
 __________________
-KY Carbon-Know Your UCR Carbon Offset Unit Characteristics
+# KY Carbon-Know Your UCR Carbon Offset Unit Characteristics
+_______________
 The Universal Carbon Registry (UCR) issues carbon offsets (also called credits) under the carbon credits as an incentive/reward model as opposed to the carbon finance model in the voluntary carbon market.
 
 The voluntary carbon market enables private investors, governments, non-governmental organizations, and businesses to voluntarily purchase carbon offsets to offset their emissions as opposed to European Carbon Permits (called European Union Allowances-EUAs). The largest category of buyers comprises private firms that purchase carbon offsets for resale or investment. EUAs are not backed by green projects and are issued by the EU regulators each month via auction in the primary market. Regulated EU companies are mandated to buy EUAs or else pay a fine to the regulator (Euro 100+the current cost of the permit (EUA) currently in the market. The EUA market is not open to investors or speculators). There is no mandatory obligations in the voluntary markets.
